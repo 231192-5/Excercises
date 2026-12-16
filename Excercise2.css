@@ -1,0 +1,29 @@
+body{
+ 
+  background-color: #FFF9F2 ;
+}
+
+p{
+  padding-top: 10px;
+  padding-bottom: 10px;
+  background-color: #5A3A22 ;
+  border:2px solid #5A3A22;
+  border-radius:6px;
+  color: #FFF9F2;
+  width: fit-content;
+}
+a{
+  color: #5A3A22;
+  text-decoration: none;
+  border:2px solid #FFF9F2;
+  border-radius: 6px;
+  background-color: #FFF9F2;
+}
+figcaption{
+  color: #FFF9F2;
+  width:100px;
+  text-align: center ;
+  border:2px solid #5A3A22;
+  border-radius: 6px;
+  background-color: #5A3A22;
+}
