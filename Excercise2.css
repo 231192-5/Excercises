@@ -31,3 +31,9 @@ img{
 border:2 px solid #5A3A22;
   border-radius: 6 px;
 }
+table{
+border:4 px solid #FFF9F2;
+  border-radius: 6 px;
+  background-color: #5A3A22;
+  color: #FFF9F2;
+}
