@@ -27,3 +27,7 @@ figcaption{
   border-radius: 6 px;
   background-color: #5A3A22;
 }
+img{
+border:2 px solid #5A3A22;
+  border-radius: 6 px;
+}
