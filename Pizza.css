@@ -24,16 +24,16 @@ p{
 
 ul{
   list-style-type: none;
-  padding: 20px;
+  padding: 20 px;
   background-color: #5A3A22;
   width: fit-content;
   
 }
 li{
-border: 2px solid #F2E8D5;
-border-radius: 14px;
-border-top: 2px solid #F2E8D5;
+border: 2 px solid #F2E8D5;
+border-radius: 14 px;
+border-top: 2 px solid #F2E8D5;
 color:#FFF9F2;
-width: 190px;
+width: 190 px;
 background-color: #5A3A22;
 }
