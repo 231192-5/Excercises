@@ -5,44 +5,44 @@ body{
 
 p{
   
-  padding: 10px;
-  margin: 10px;
+  padding: 10 px;
+  margin: 10 px;
   background-color: #F2E8D5;
   text-align: center;
-  width: 300px;
+  width: 300 px;
   float: left ;
 }
 #top{
-  width: 330px;
+  width: 330 px;
 }
 
 ul{
   list-style-type: none;
-  padding: 20px;
+  padding: 20 px;
   background-color: #5A3A22;
   width: fit-content;
-    margin: 10px;
+    margin: 10 px;
 }
 li{
-border: 2px solid #F2E8D5;
-border-radius: 14px;
-border-top: 2px solid #F2E8D5;
+border: 2 px solid #F2E8D5;
+border-radius: 14 px;
+border-top: 2 px solid #F2E8D5;
 color: #FFF9F2;
-width: 190px;
+width: 190 px;
 background-color: #5A3A22;
 }
 div{
   height: fit-content;
-  border: 2px solid #5A3A22 ;
+  border: 2 px solid #5A3A22 ;
 
 }
 .for1{
-  padding: 10px;
-  margin: 10px;
-  border: 0px;
+  padding: 10 px;
+  margin: 10 px;
+  border: 0 px;
 }
 .area1{
-  padding: 10px;
-  margin: 10px;
+  padding: 10 px;
+  margin: 10 px;
  
 }
