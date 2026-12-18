@@ -4,19 +4,19 @@ body{
 }
 
 p{
-  padding-top: 10px;
-  padding-bottom: 10px;
+  padding-top: 10 px;
+  padding-bottom: 10 px;
   background-color: #F2E8D5;
   text-align: center;
-  width: 230px;
+  width: 230 px;
   float: left ;
 }
 #inf{
-  padding-top: 10px;
-  padding-bottom: 10px;
+  padding-top: 10 px;
+  padding-bottom: 10 px;
   background-color: #F2E8D5;
   text-align: center;
-  width: 230px;
+  width: 230 px;
   float: left ;
   border: px dashed #5A3A22;
 }
@@ -26,7 +26,7 @@ ul{
  list-style-type: none;
   background-color:#5A3A22;
   color: #F2E8D5;
-  padding: 20px;
+  padding: 20 px;
 
   
 }
