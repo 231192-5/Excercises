@@ -29,5 +29,5 @@ ul{
   padding: 20 px;
   border: 2 px solid #FFF9F2 ;
   border-radius: 16 px;
-  
+  width: fit-content;
 }
