@@ -4,36 +4,45 @@ body{
 }
 
 p{
-  padding-top: 10 px;
-  padding-bottom: 10 px;
+  
+  padding: 10px;
+  margin: 10px;
   background-color: #F2E8D5;
   text-align: center;
-  width: 230 px;
+  width: 300px;
   float: left ;
 }
-#inf{
-  padding-top: 10 px;
-  padding-bottom: 10 px;
-  background-color: #F2E8D5;
-  text-align: center;
-  width: 230 px;
-  float: left ;
-  border: px dashed #5A3A22;
+#top{
+  width: 330px;
 }
-
 
 ul{
   list-style-type: none;
-  padding: 20 px;
+  padding: 20px;
   background-color: #5A3A22;
   width: fit-content;
-  
+    margin: 10px;
 }
 li{
-border: 2 px solid #F2E8D5;
-border-radius: 14 px;
-border-top: 2 px solid #F2E8D5;
-color:#FFF9F2;
-width: 190 px;
+border: 2px solid #F2E8D5;
+border-radius: 14px;
+border-top: 2px solid #F2E8D5;
+color: #FFF9F2;
+width: 190px;
 background-color: #5A3A22;
+}
+div{
+  height: fit-content;
+  border: 2px solid #5A3A22 ;
+
+}
+.for1{
+  padding: 10px;
+  margin: 10px;
+  border: 0px;
+}
+.area1{
+  padding: 10px;
+  margin: 10px;
+ 
 }
