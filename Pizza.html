@@ -4,62 +4,88 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Pizza Store </title>
-  <link rel="stylesheet" href="Pizza/Excercise.css" title="" type="" />
+  <title>Excellent Store </title>
+  <link rel="stylesheet" href="CSS/Excercise.css" title="" type="" />
 </head>
 
 <body>
   <!-- Pizza ordering -->
-   
+  
   <form action="">
-   <p id="">Your information: </p>
-   <br><br><br/><br>
-    <label>Name: <input type="text" name="" placeholder="Name"></label>
+    <div>
+      <p>Your information </p>
+      <br><br><br /><br>
+      <div class="for1">
+        
+        <label>Name: <input type="text" name="" placeholder="Name"></label>
+        <br /><br />
+        <label>Address: <input type="text" name="" placeholder="You Address "></label>
+        <br /><br />
+        <label>Telephone Number: <input type="tel" name="" placeholder="phone Number "></label>
+        <br /><br />
+        <label>Email:<input type="email" name="" placeholder="Your Email "></label>
+        
+      </div>
+      <br><br>
+    </div>
     <br /><br />
-    <label>Address: <input type="text" name="" placeholder="You Address "></label>
-    <br /><br />
-    <label>Telephone Number: <input type="tel" name="" placeholder="phone Number "></label>
-    <br /><br />
-    <label>Email:<input type="email" name="" placeholder="Your Email "></label>
-    <br /><br />
-    <label for="area">Delivery interactions:</label>
-    <br> <br>
-    
-    <textarea name="" id="area" cols="30" rows="5" placeholder="No more than 400 characters" maxlength="400"></textarea>
+    <div class="area1">
+      
+      <label for="area">Delivery interactions:</label>
+      <br> <br>
+      
+      <textarea name="" id="area" cols="30" rows="5" placeholder="No more than 400 characters" maxlength="400"></textarea>
+      
+    </div>
     <br><br>
     <p>Design Your Dream Pizza:</p>
     <br><br><br /><br>
-    <p>Crust(choose one just ):</p>
-   <br><br> <br>
-    <ul>
-      <li><input type="radio" name="Crust" checked>Classic white</li>
-      <li><input type="radio" name="Crust"> Multigrain</li>
-      <li><input type="radio" name="Crust"> Cheese-stuffed crust</li>
-      <li><input type="radio" name="Crust"> Gluten-free</li>
-    </ul>
     
-    <p>Topping(choose as many as you want):</p>
+    <div>
+      <p>Crust(choose one):</p>
+      <br><br> <br>
+      <ul>
+        <li><input type="radio" name="Crust" checked>Classic white</li>
+        <li><input type="radio" name="Crust"> Multigrain</li>
+        <li><input type="radio" name="Crust"> Cheese-stuffed crust</li>
+        <li><input type="radio" name="Crust"> Gluten-free</li>
+      </ul>
+      
+    </div>
+    
     <br><br><br>
-    
-    <ul>
-      <li> <input type="checkbox" name="Topping" checked> Red sauce</li>
-      <li> <input type="checkbox" name="Topping"> White sauce</li>
-      <li> <input type="checkbox" name="Topping">Mozzarella cheese</li>
-      <li> <input type="checkbox" name="Topping"> pepperoni</li>
-      <li> <input type="checkbox" name="Topping"> Mushrooms</li>
-      <li> <input type="checkbox" name="Topping">peppers</li>
-      <li> <input type="checkbox" name="Topping">Anchovies</li>
-    </ul>
-    
-    <p>Number:</p>
-    <br><br><br /><br>
-    <label for="num">How many pizzas:</label>
-    <input type="number" name="number" min="1" step="1" value="1" id="num">
+    <div>
+      <p id="top">Topping(choose as many as you want):</p>
+      <br><br><br>
+      
+      <ul>
+        
+        <li> <input type="checkbox" name="Topping" checked> Red sauce</li>
+        <li> <input type="checkbox" name="Topping"> White sauce</li>
+        <li> <input type="checkbox" name="Topping">Mozzarella cheese</li>
+        <li> <input type="checkbox" name="Topping"> pepperoni</li>
+        <li> <input type="checkbox" name="Topping"> Mushrooms</li>
+        <li> <input type="checkbox" name="Topping">peppers</li>
+        <li> <input type="checkbox" name="Topping">Anchovies</li>
+      </ul>
+      
+    </div>
+    <br />
+    <div>
+      
+      <p>Number:</p>
+      <br><br><br /><br>
+      <div class="for1">
+        
+        <label for="num">How many pizzas:</label>
+        <input type="number" name="number" min="1" step="1" value="1" id="num">
+        
+      </div>
+      
+    </div>
     <br> <br>
     <input type="submit" value="Bring me a pizza!">
-      <p>Enjoy your great pizza </p>
   </form>
-
 </body>
 
 </html>
