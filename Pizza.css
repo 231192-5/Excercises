@@ -23,13 +23,11 @@ p{
 
 
 ul{
- list-style-type: none;
-  background-color:#5A3A22;
-  color: #F2E8D5;
-  padding: 20 px;
-  border: 2 px solid #FFF9F2 ;
-  border-radius: 16 px;
+  list-style-type: none;
+  padding: 20px;
+  background-color: #5A3A22;
   width: fit-content;
+  
 }
 li{
 background-color:#F2E8D5;
