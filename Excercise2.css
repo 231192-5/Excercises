@@ -41,3 +41,10 @@ caption{
   color:#5A3A22;
   
 }
+ul{
+  list-style-type: none;
+  padding: 20 px;
+  background-color: #5A3A22;
+  width: fit-content;
+    margin: 10 px;
+}
