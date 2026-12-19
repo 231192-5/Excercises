@@ -48,3 +48,11 @@ ul{
   width: fit-content;
     margin: 10 px;
 }
+li{
+border: 2 px solid #F2E8D5;
+border-radius: 14 px;
+border-top: 2 px solid #F2E8D5;
+color: #FFF9F2;
+width: 190 px;
+background-color: #5A3A22;
+}
