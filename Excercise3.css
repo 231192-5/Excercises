@@ -1,18 +1,48 @@
-.par{
+/*.par{
   background-color: red;
-  width: 100 %;
-  padding: 10 px;
+  width: 100%;
+  padding: 10px;
 }
 div{
   
   background-color: #fffedf;
-  padding-top: 10 px;
-  padding-bottom: 10 px;
+  padding-top: 10px;
+  padding-bottom: 10px;
   text-align: center;
-  width: calc ((100 % - 10 %)/4);
-  margin-left: 10 px;
+  width: calc((100% - 10%)/4);
+  margin-left: 10px;
   float: left;
 }
 #clear{
   clear: both ;
+}
+*/
+.one{
+  background-color: red;
+  padding: 10px;
+  color: #eee;
+width: 60px;
+margin-bottom: 10px;
+
+}
+.two {
+background-color: red;
+  padding: 10px;
+  color: #eee;
+  position: sticky;
+width:60px;
+}
+
+table{
+  background-color: rgb(1700, 240, 220);;
+  border: 2px solid red;
+  border-radius: 8px;
+}
+table th{
+background-color: rgb(70, 30, 30) ;
+color:  rgb(1700, 240, 220);
+  border: 2px solid red;
+}
+table td {
+border: 2px solid red;
 }
