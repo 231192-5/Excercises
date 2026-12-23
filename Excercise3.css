@@ -1,0 +1,18 @@
+.par{
+  background-color: red;
+  width: 100%;
+  padding: 10px;
+}
+div{
+  
+  background-color: #fffedf;
+  padding-top: 10px;
+  padding-bottom: 10px;
+  text-align: center;
+  width: calc((100% - 10%)/4);
+  margin-left: 10px;
+  float: left;
+}
+#clear{
+  clear: both ;
+}
