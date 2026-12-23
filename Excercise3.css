@@ -1,16 +1,16 @@
 .par{
   background-color: red;
-  width: 100%;
-  padding: 10px;
+  width: 100 %;
+  padding: 10 px;
 }
 div{
   
   background-color: #fffedf;
-  padding-top: 10px;
-  padding-bottom: 10px;
+  padding-top: 10 px;
+  padding-bottom: 10 px;
   text-align: center;
-  width: calc((100% - 10%)/4);
-  margin-left: 10px;
+  width: calc ((100 % - 10 %)/4);
+  margin-left: 10 px;
   float: left;
 }
 #clear{
