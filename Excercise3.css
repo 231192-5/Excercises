@@ -19,30 +19,30 @@ div{
 */
 .one{
   background-color: red;
-  padding: 10px;
+  padding: 10 px;
   color: #eee;
-width: 60px;
-margin-bottom: 10px;
+width: 60 px;
+margin-bottom: 10 px;
 
 }
 .two {
 background-color: red;
-  padding: 10px;
+  padding: 10 px;
   color: #eee;
   position: sticky;
-width:60px;
+width:60 px;
 }
 
 table{
-  background-color: rgb(1700, 240, 220);;
-  border: 2px solid red;
-  border-radius: 8px;
+  background-color: rgb (1700, 240, 220);;
+  border: 2 px solid red;
+  border-radius: 8 px;
 }
 table th{
-background-color: rgb(70, 30, 30) ;
-color:  rgb(1700, 240, 220);
-  border: 2px solid red;
+background-color: rgb (70, 30, 30) ;
+color:  rgb (1700, 240, 220);
+  border: 2 px solid red;
 }
 table td {
-border: 2px solid red;
+border: 2 px solid red;
 }
